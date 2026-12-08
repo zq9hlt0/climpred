@@ -1267,7 +1267,7 @@ Collaboration between Riley Brady and Aaron Spring begins.
 .. _`Aaron Spring`: https://github.com/aaronspring
 .. _`Anderson Banihirwe`: https://github.com/andersy005
 .. _`Andrew Huang`: https://github.com/ahuang11
-.. _`Anish Pentyala`: https://github.com/zq9hlt0
+.. _`zq9hlt0`: https://github.com/zq9hlt0
 .. _`Dougie Squire`: https://github.com/dougiesquire
 .. _`Kathy Pegion`: https://github.com/kpegion
 .. _`Mathias Hauser`: https://github.com/mathause
